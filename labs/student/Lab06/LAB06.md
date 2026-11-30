@@ -116,8 +116,16 @@ For one additional check, predict what happens at an individual size limit of 10
 Write only these three short answers:
 
 1. What selected labels and sizes did you predict at 250 MB, and did the saved report agree?
+
+It did agree (lab06_notes)
+
 2. What changed at 100 MB? Give one included or excluded record as evidence.
+
+The first H1 scene as well as H3 were excluded, both were eligible but now they were over the size limit
+
 3. If you used an LLM, what suggestion did you accept or change, and which exact example checked it? If you did not use one, say so and describe one check you made yourself.
+
+I didn't use an LLM. My check was whether the code used < or <= to compare with max_size_mb, in order to know if files of size equal to the limit are still considered, which they should be.
 
 At home assistance is allowed. Make your initial prediction and coding attempt first, then ask for a hint or help with one part if needed. You remain responsible for explaining your loop and the two limits.
 
