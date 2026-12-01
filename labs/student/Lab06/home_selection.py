@@ -1,6 +1,7 @@
 """Lab 06 home starter: write choose_scenes; the file handling is complete."""
 
 from pathlib import Path
+
 import pandas as pd
 
 MAX_CLOUD = 20
