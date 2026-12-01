@@ -127,6 +127,6 @@ The first H1 scene as well as H3 were excluded, both were eligible but now they 
 
 I didn't use an LLM. My check was whether the code used < or <= to compare with max_size_mb, in order to know if files of size equal to the limit are still considered, which they should be.
 
-At home assistance is allowed. Make your initial prediction and coding attempt first, then ask for a hint or help with one part if needed. You remain responsible for explaining your loop and the two limits.
+At home assistagitce is allowed. Make your initial prediction and coding attempt first, then ask for a hint or help with one part if needed. You remain responsible for explaining your loop and the two limits.
 
 Submit the completed `home_selection.py` and `lab06_notes.md` through the existing repository workflow. Keep generated CSVs in the ignored results folder. This homework is separate from any agreed class catch-up work.

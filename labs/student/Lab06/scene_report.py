@@ -5,6 +5,7 @@ report is empty and all counts are zero because the coding tasks are unfinished.
 """
 
 from pathlib import Path
+
 import pandas as pd
 
 MAX_CLOUD = 20
@@ -36,6 +37,8 @@ def summarize_results(results):
     """Count the stored statuses, including three zero counts for empty input."""
     counts = {"ELIGIBLE": 0, "CLOUDY": 0, "INVALID": 0}
     # TASK C3: write a loop that counts the status in each result dictionary.
+    for result in results:
+        counts[result["status"]] += 1
     return counts
 
 
