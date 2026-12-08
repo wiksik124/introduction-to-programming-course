@@ -4,7 +4,15 @@
 
 Our plan in plain language
 
-- 
+1. Import data pd.read.csv()
+2. Convert m -> mm
+3. plot pos us time
+4. find before and after
+5. subtract after - before for N, E
+6. Wrap 1-5 in a for loop
+7. Import station locations
+8. p... location to match output of 6
+9. Plot final map
 
 My prediction from the POMM time series
 
