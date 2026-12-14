@@ -11,7 +11,7 @@ Our plan in plain language
 5. subtract after - before for N, E
 6. Wrap 1-5 in a for loop
 7. Import station locations
-8. p... location to match output of 6
+8. parse location to match output of 6
 9. Plot final map
 
 My prediction from the POMM time series
